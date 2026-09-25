@@ -1,4 +1,3 @@
-import React from 'react';
 import logo from '../../assets/icons/logo.svg'
 import arrowRight from '../../assets/icons/arrow-right.svg'
 import menu from '../../assets/icons/menu.svg'
