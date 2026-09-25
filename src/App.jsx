@@ -1,11 +1,15 @@
 import './App.css'
-import Navbar from './components/Sections/Navbar'
+import Hero from './components/Sections/Hero'
+import Navbar from './components/sections/Navbar'
 
 function App() {
 
   return (
     <>
     <Navbar/>
+    <main>
+      <Hero/>
+    </main>
     </>
   )
 }
