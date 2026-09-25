@@ -42,7 +42,7 @@ const Navbar = () => {
 
                     {/* <!-- Mobile Menu Toggle Button --> */}
                     <div className="flex md:hidden">
-                        <button id="mobile-menu-btn" type="button" aria-label="Toggle Navigation" className="p-2 rounded-lg text-neutral-400 hover:text-white hover:bg-neutral-900 border border-neutral-800">
+                        <button  type="button" aria-label="Toggle Navigation" className="p-2 rounded-lg text-neutral-400 hover:text-white hover:bg-neutral-900 border border-neutral-800">
                             <img src={menu} alt="Menu" className="w-5 h-5 invert" />
                             <img src={close} alt="Close" className="w-5 h-5 invert hidden" />
                         </button>
@@ -52,7 +52,7 @@ const Navbar = () => {
             </div>
 
             {/* <!-- Mobile Drawer --> */}
-            <div id="mobile-menu" className="hidden md:hidden border-b border-neutral-800 bg-black/95 px-4 pt-3 pb-6 space-y-3 font-sans text-sm">
+            <div className="hidden md:hidden border-b border-neutral-800 bg-black/95 px-4 pt-3 pb-6 space-y-3 font-sans text-sm">
                 <a href="#features" className="block px-3 py-2 rounded-md text-neutral-300 hover:bg-neutral-900 hover:text-white">Features</a>
                 <a href="#solutions" className="block px-3 py-2 rounded-md text-neutral-300 hover:bg-neutral-900 hover:text-white">Solutions</a>
                 <a href="#testimonials" className="block px-3 py-2 rounded-md text-neutral-300 hover:bg-neutral-900 hover:text-white">Customers</a>
