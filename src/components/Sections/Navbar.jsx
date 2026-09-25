@@ -1,10 +1,13 @@
+import { useState } from 'react'
 import logo from '../../assets/icons/logo.svg'
 import arrowRight from '../../assets/icons/arrow-right.svg'
 import menu from '../../assets/icons/menu.svg'
 import close from '../../assets/icons/close.svg'
+import {navLinks} from '../data/data'
 
 
 const Navbar = () => {
+    const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
     return (
         <header className="sticky top-0 z-50 w-full border-b border-[#1f1f1f] bg-black/80 backdrop-blur-md transition-all">
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -41,9 +44,16 @@ const Navbar = () => {
 
                     {/* <!-- Mobile Menu Toggle Button --> */}
                     <div className="flex md:hidden">
-                        <button  type="button" aria-label="Toggle Navigation" className="p-2 rounded-lg text-neutral-400 hover:text-white hover:bg-neutral-900 border border-neutral-800">
-                            <img src={menu} alt="Menu" className="w-5 h-5 invert" />
-                            <img src={close} alt="Close" className="w-5 h-5 invert hidden" />
+                        <button
+                            className="p-2 rounded-lg text-neutral-400 hover:text-white hover:bg-neutral-900 border border-neutral-800"
+                            onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+                            type="button"
+                            aria-label="Toggle Navigation"
+                        >
+                            {
+                                mobileMenuOpen ? <img src={close} alt="Close" className="w-5 h-5 invert hidden" />
+                                    : <img src={menu} alt="Menu" className="w-5 h-5 invert" />
+                            }
                         </button>
                     </div>
 
@@ -51,20 +61,41 @@ const Navbar = () => {
             </div>
 
             {/* <!-- Mobile Drawer --> */}
-            <div className="hidden md:hidden border-b border-neutral-800 bg-black/95 px-4 pt-3 pb-6 space-y-3 font-sans text-sm">
-                <a href="#features" className="block px-3 py-2 rounded-md text-neutral-300 hover:bg-neutral-900 hover:text-white">Features</a>
-                <a href="#solutions" className="block px-3 py-2 rounded-md text-neutral-300 hover:bg-neutral-900 hover:text-white">Solutions</a>
-                <a href="#testimonials" className="block px-3 py-2 rounded-md text-neutral-300 hover:bg-neutral-900 hover:text-white">Customers</a>
-                <a href="#pricing" className="block px-3 py-2 rounded-md text-neutral-300 hover:bg-neutral-900 hover:text-white">Pricing</a>
-                <a href="#faq" className="block px-3 py-2 rounded-md text-neutral-300 hover:bg-neutral-900 hover:text-white">Documentation</a>
-                <div className="pt-4 border-t border-neutral-800 flex flex-col gap-2">
-                    <a href="#login" className="text-center py-2 text-sm text-neutral-300 bg-neutral-900 border border-neutral-800 rounded-lg">Log In</a>
-                    <a href="#pricing" className="inline-flex items-center justify-center gap-1.5 text-center py-2 text-sm font-medium text-black bg-white rounded-lg">
-                        <span>Deploy Free</span>
-                        <img src={arrowRight} alt="arrowRight" className="w-3.5 h-3.5 invert" />
-                    </a>
-                </div>
-            </div>
+
+            {
+                mobileMenuOpen && (
+                    <div className="md:hidden border-b border-neutral-800 bg-black/95 px-4 pt-3 pb-6 space-y-3 font-sans text-sm">
+                        {
+                            navLinks.map((link, index) => (
+                                <a
+                                    key={index}
+                                    href={link.href}
+                                    onClick={() => setMobileMenuOpen(false)}
+                                    className="block px-3 py-2 rounded-md text-neutral-300 hover:bg-neutral-900 hover:text-white"
+                                >
+                                    {link.label}
+                                </a>
+                            ))
+                        }
+                        <div className="pt-4 border-t border-neutral-800 flex flex-col gap-2">
+                            <a
+                                href="#login"
+                                className="text-center py-2 text-sm text-neutral-300 bg-neutral-900 border border-neutral-800 rounded-lg"
+                                onClick={() => setMobileMenuOpen(false)}
+                            >Log In</a>
+                            <a
+                                href="#pricing"
+                                className="inline-flex items-center justify-center gap-1.5 text-center py-2 text-sm font-medium text-black bg-white rounded-lg"
+                                onClick={() => setMobileMenuOpen(false)}
+                            >
+                                <span>Deploy Free</span>
+                                <img src={arrowRight} alt="arrowRight" className="w-3.5 h-3.5 invert" />
+                            </a>
+                        </div>
+                    </div>
+                )
+            }
+
         </header>
     );
 };
