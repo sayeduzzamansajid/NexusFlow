@@ -1,5 +1,6 @@
 import './App.css'
 import Hero from './components/sections/Hero'
+import LogoCloud from './components/sections/LogoCloud'
 import Navbar from './components/sections/Navbar'
 
 function App() {
@@ -9,6 +10,7 @@ function App() {
       <Navbar />
       <main>
         <Hero />
+        <LogoCloud/>
       </main>
     </>
   )
