@@ -1,10 +1,11 @@
 import './App.css'
+import Navbar from './components/Sections/Navbar'
 
 function App() {
 
   return (
     <>
-      <div> NexusFlow</div>
+    <Navbar/>
     </>
   )
 }
