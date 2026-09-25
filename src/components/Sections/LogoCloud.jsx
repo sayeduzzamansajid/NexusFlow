@@ -1,4 +1,4 @@
-import { brands } from "../data/data";
+import { brands } from '../../data/data'
 
 const LogoCloud = () => {
     return (

@@ -1,0 +1,61 @@
+export const navLinks = [
+    { label: 'Features', href: '#features' },
+    { label: 'Solutions', href: '#solutions' },
+    { label: 'Customers', href: '#testimonials' },
+    { label: 'Pricing', href: '#pricing' },
+    { label: 'Faq', href: '#faq' }
+]
+
+export const brands = [
+    { name: 'Acme', src: '/src/assets/logos/acme.svg' },
+    { name: 'Linearify', src: '/src/assets/logos/linear.svg' },
+    { name: 'PulseScale', src: '/src/assets/logos/pulse.svg' },
+    { name: 'NovaSphere', src: '/src/assets/logos/novasphere.svg' },
+    { name: 'CloudForge', src: '/src/assets/logos/cloudforge.svg' },
+    { name: 'DevMatrix', src: '/src/assets/logos/devmatrix.svg' }
+]
+
+export const featuredData = [
+  {
+    id: '01',
+    code: '01 / AUTOMATIONS',
+    icon: '/src/assets/icons/sparkles.svg',
+    title: 'AI-Driven Sprints',
+    description: 'Auto-generate PR summaries, triage incoming bug tickets, and balance developer capacity with natural language prompts.'
+  },
+  {
+    id: '02',
+    code: '02 / CANVAS',
+    icon: '/src/assets/icons/zap.svg',
+    title: 'Real-time Architecture Canvas',
+    description: 'Co-design system architectures, map dependencies, and link live GitHub repositories directly into visual planning boards.'
+  },
+  {
+    id: '03',
+    code: '03 / ANALYTICS',
+    icon: '/src/assets/icons/sparkles.svg',
+    title: 'Predictive Cycle Time',
+    description: 'Machine learning forecasts on deployment bottlenecks, PR review lag times, and sprint velocity trends.'
+  },
+  {
+    id: '04',
+    code: '04 / COMPLIANCE',
+    icon: '/src/assets/icons/shield.svg',
+    title: 'SOC2 Type II Security',
+    description: 'End-to-end 256-bit encryption, role-based access control, custom SAML SSO, and complete audit logging by default.'
+  },
+  {
+    id: '05',
+    code: '05 / ECOSYSTEM',
+    icon: '/src/assets/icons/shield.svg',
+    title: '100+ Integrations',
+    description: 'Bi-directional webhooks and sync with GitHub, GitLab, Jira, Figma, Linear, Slack, Notion, and Datadog.'
+  },
+  {
+    id: '06',
+    code: '06 / PIPELINES',
+    icon: '/src/assets/icons/zap.svg',
+    title: 'Serverless CI/CD Triggers',
+    description: 'Instant execution of build, test, and release gates across isolated edge environments with zero cold starts.'
+  }
+]

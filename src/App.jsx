@@ -1,4 +1,5 @@
 import './App.css'
+import Feature from './components/sections/Feature'
 import Hero from './components/sections/Hero'
 import LogoCloud from './components/sections/LogoCloud'
 import Navbar from './components/sections/Navbar'
@@ -10,7 +11,8 @@ function App() {
       <Navbar />
       <main>
         <Hero />
-        <LogoCloud/>
+        <LogoCloud />
+        <Feature />
       </main>
     </>
   )

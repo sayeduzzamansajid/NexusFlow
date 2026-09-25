@@ -1,9 +1,9 @@
 import { useState } from 'react'
-import logo from '../../assets/icons/logo.svg'
 import arrowRight from '../../assets/icons/arrow-right.svg'
-import menu from '../../assets/icons/menu.svg'
 import close from '../../assets/icons/close.svg'
-import {navLinks} from '../data/data'
+import logo from '../../assets/icons/logo.svg'
+import menu from '../../assets/icons/menu.svg'
+import { navLinks } from '../../data/data'
 
 
 const Navbar = () => {
