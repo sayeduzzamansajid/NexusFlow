@@ -1,16 +1,41 @@
-# React + Vite
+# NexusFlow
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A **React + Tailwind CSS** implementation of the NexusFlow landing page for the **Learn With Sumit React Assignment – Module 01**.
 
-Currently, two official plugins are available:
+## Objective
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The goal was to convert the provided **HTML + Tailwind CSS landing page** into a complete **Vite + React** project while keeping the original design as close to pixel-perfect as possible.
 
-## React Compiler
+## Outcome 
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+learning and practice of React component architecture, reusable components, props, and dynamic rendering.
 
-## Expanding the ESLint configuration
+### Implemented
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Converted the complete HTML template to React
+- Built with **Vite + React**
+- Configured **Tailwind CSS v4**
+- Created reusable React components
+- Used **Props** for reusable components
+- Used **Arrays of Objects** for dynamic content
+- Used `.map()` for dynamic rendering
+- Maintained the original layout and styling
+- Added responsive design for mobile, tablet, and desktop
+
+## Tech Stack
+
+- React
+- Vite
+- Tailwind CSS v4
+- JavaScript / JSX
+
+## Run Locally
+
+## Run Locally
+
+```bash
+git clone https://github.com/sayeduzzamansajid/NexusFlow
+cd NexusFlow
+npm install
+npm run dev
+```
