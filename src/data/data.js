@@ -103,3 +103,56 @@ export const testimonialData = [
     avatar: '/src/assets/images/avatar-3.svg'
   }
 ]
+
+export const PricingPlans = [
+  {
+    name: 'Hobby',
+    description: 'For individual builders and personal projects',
+    priceMonthly: '$0',
+    priceAnnual: '$0',
+    unit: '/ month',
+    featured: false,
+    ctaText: 'Start Free',
+    ctaLink: '#deploy',
+    features: [
+      'Up to 3 Projects',
+      'Unlimited Kanban Boards',
+      'Standard GitHub Sync',
+      'Community Support'
+    ]
+  },
+  {
+    name: 'Pro',
+    description: 'For fast-moving engineering teams and scaleups',
+    priceMonthly: '$20',
+    priceAnnual: '$16',
+    unit: '/ user / month',
+    featured: true,
+    popularBadge: 'POPULAR',
+    ctaText: 'Upgrade to Pro',
+    ctaLink: '#deploy',
+    features: [
+      'Unlimited Projects & Sprints',
+      '10,000 AI Agent Executions / mo',
+      'Predictive Sprint Analytics',
+      'Full Ecosystem Integrations',
+      'Priority 24/7 SLA Support'
+    ]
+  },
+  {
+    name: 'Enterprise',
+    description: 'For mission-critical compliance & security',
+    priceMonthly: 'Custom',
+    priceAnnual: 'Custom',
+    unit: '',
+    featured: false,
+    ctaText: 'Contact Sales',
+    ctaLink: '#contact',
+    features: [
+      'Dedicated SAML SSO & SCIM',
+      'Custom Data Residency',
+      '99.99% Uptime Guarantee SLA',
+      'Dedicated Technical Architect'
+    ]
+  }
+]
