@@ -4,7 +4,7 @@ import sparkles from '../../assets/icons/sparkles.svg'
 import globe from '../../assets/icons/globe.svg'
 import arrowRight from '../../assets/icons/arrow-right.svg'
 
-const Spotlight = () => {
+const Solutions = () => {
     return (
         <section className="py-24 border-b border-neutral-800 bg-black">
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-28">
@@ -78,7 +78,7 @@ const Spotlight = () => {
 
                 </div>
 
-                {/* <!-- Spotlight 2: Velocity & Capacity --> */}
+                {/* <!-- Solutions 2: Velocity & Capacity --> */}
                 <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
 
                     <div className="lg:col-span-6 order-2 lg:order-1">
@@ -147,4 +147,4 @@ const Spotlight = () => {
     );
 };
 
-export default Spotlight;
+export default Solutions;

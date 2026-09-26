@@ -1,10 +1,11 @@
 import './App.css'
 import Feature from './components/sections/Feature'
+import Footer from './components/sections/Footer'
 import Hero from './components/sections/Hero'
 import LogoCloud from './components/sections/LogoCloud'
 import Matrics from './components/sections/Matrics'
 import Navbar from './components/sections/Navbar'
-import Spotlight from './components/sections/Spotlight'
+import Solutions from './components/sections/Solutions'
 import Testimonials from './components/sections/Testimonials'
 
 function App() {
@@ -16,10 +17,11 @@ function App() {
         <Hero />
         <LogoCloud />
         <Feature />
-        <Spotlight />
+        <Solutions />
         <Matrics />
         <Testimonials />
       </main>
+      <Footer/>
     </>
   )
 }
