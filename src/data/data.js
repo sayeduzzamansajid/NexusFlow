@@ -1,18 +1,18 @@
 export const navLinks = [
-    { label: 'Features', href: '#features' },
-    { label: 'Solutions', href: '#solutions' },
-    { label: 'Customers', href: '#testimonials' },
-    { label: 'Pricing', href: '#pricing' },
-    { label: 'Faq', href: '#faq' }
+  { label: 'Features', href: '#features' },
+  { label: 'Solutions', href: '#solutions' },
+  { label: 'Customers', href: '#testimonials' },
+  { label: 'Pricing', href: '#pricing' },
+  { label: 'Faq', href: '#faq' }
 ]
 
 export const brands = [
-    { name: 'Acme', src: '/src/assets/logos/acme.svg' },
-    { name: 'Linearify', src: '/src/assets/logos/linear.svg' },
-    { name: 'PulseScale', src: '/src/assets/logos/pulse.svg' },
-    { name: 'NovaSphere', src: '/src/assets/logos/novasphere.svg' },
-    { name: 'CloudForge', src: '/src/assets/logos/cloudforge.svg' },
-    { name: 'DevMatrix', src: '/src/assets/logos/devmatrix.svg' }
+  { name: 'Acme', src: '/src/assets/logos/acme.svg' },
+  { name: 'Linearify', src: '/src/assets/logos/linear.svg' },
+  { name: 'PulseScale', src: '/src/assets/logos/pulse.svg' },
+  { name: 'NovaSphere', src: '/src/assets/logos/novasphere.svg' },
+  { name: 'CloudForge', src: '/src/assets/logos/cloudforge.svg' },
+  { name: 'DevMatrix', src: '/src/assets/logos/devmatrix.svg' }
 ]
 
 export const featuredData = [
@@ -57,5 +57,28 @@ export const featuredData = [
     icon: '/src/assets/icons/zap.svg',
     title: 'Serverless CI/CD Triggers',
     description: 'Instant execution of build, test, and release gates across isolated edge environments with zero cold starts.'
+  }
+]
+
+export const matricsData = [
+  {
+    stat: '99.99%',
+    label: 'UPTIME SLA',
+    description: 'Enterprise grade availability'
+  },
+  {
+    stat: '250K+',
+    label: 'DEVELOPERS',
+    description: 'Building across 140+ countries'
+  },
+  {
+    stat: '15M+',
+    label: 'BUILDS / MO',
+    description: 'Automated with zero failures'
+  },
+  {
+    stat: '4.9 / 5',
+    label: 'SATISFACTION',
+    description: 'From over 3,000+ verified teams'
   }
 ]
