@@ -1,5 +1,6 @@
 import './App.css'
 import CTA from './components/sections/CTA'
+import FAQ from './components/sections/FAQ'
 import Feature from './components/sections/Feature'
 import Footer from './components/sections/Footer'
 import Hero from './components/sections/Hero'
@@ -21,9 +22,10 @@ function App() {
         <Solutions />
         <Matrics />
         <Testimonials />
-        <CTA/>
+        <FAQ />
+        <CTA />
       </main>
-      <Footer/>
+      <Footer />
     </>
   )
 }
