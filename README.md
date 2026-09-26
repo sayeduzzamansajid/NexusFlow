@@ -5,7 +5,7 @@ A **React + Tailwind CSS** implementation of the NexusFlow landing page for the 
 
 ## Live Demo
 
-🔗 [NexusFlow Live Demo](YOUR_LIVE_LINK_HERE)
+🔗 [NexusFlow Live Demo](https://sajid-nexus-flow.vercel.app/)
 
 
 
