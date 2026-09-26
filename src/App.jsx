@@ -5,6 +5,7 @@ import LogoCloud from './components/sections/LogoCloud'
 import Matrics from './components/sections/Matrics'
 import Navbar from './components/sections/Navbar'
 import Spotlight from './components/sections/Spotlight'
+import Testimonials from './components/sections/Testimonials'
 
 function App() {
 
@@ -15,8 +16,9 @@ function App() {
         <Hero />
         <LogoCloud />
         <Feature />
-        <Spotlight/>
-        <Matrics/>
+        <Spotlight />
+        <Matrics />
+        <Testimonials />
       </main>
     </>
   )
