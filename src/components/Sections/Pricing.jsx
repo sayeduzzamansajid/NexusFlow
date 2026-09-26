@@ -22,35 +22,19 @@ const Pricing = () => {
                     {/* <!-- Monthly / Annual Toggle --> */}
 
                     <div className="pt-4 flex items-center justify-center gap-3 font-mono text-xs">
-                        <span id="monthly-label" className="text-white">Monthly</span>
-                        <button id="billing-toggle" type="button" role="switch" aria-checked="false" className="relative inline-flex h-5 w-10 flex-shrink-0 cursor-pointer rounded-full border border-neutral-700 bg-neutral-900 transition-colors focus:outline-none">
-                            <span id="toggle-indicator" className="pointer-events-none inline-block h-4 w-4 transform rounded-full bg-white shadow transition translate-x-0.5 mt-0.5"></span>
-                        </button>
-                        <span className="text-neutral-500 flex items-center gap-1">
-                            Annual
-                            <span className="px-1.5 py-0.5 text-[10px] text-emerald-400 bg-emerald-950 border border-emerald-800 rounded">Save 20%</span>
-                        </span>
-                    </div>
-                    <div className="pt-4 flex items-center justify-center gap-3 font-mono text-xs">
-                        <span className={!isAnnual ? 'text-white' : 'text-neutral-500'}></span>
+                        <span className={!isAnnual ? 'text-white' : 'text-neutral-500'}>Monthly</span>
                         <button
                             type="button"
                             role="switch"
                             aria-checked={isAnnual}
                             onClick={() => setIsAnnual(!isAnnual)}
-                            classNameName="relative inline-flex h-5 w-10 flex-shrink-0 cursor-pointer rounded-full border border-neutral-700 bg-neutral-900 transition-colors focus:outline-none"
+                            className="relative inline-flex h-5 w-10 flex-shrink-0 cursor-pointer rounded-full border border-neutral-700 bg-neutral-900 transition-colors focus:outline-none"
                         >
-                            <span
-                                classNameName={`pointer-events-none inline-block h-4 w-4 transform rounded-full bg-white shadow transition mt-0.5 ${isAnnual ? 'translate-x-5' : 'translate-x-0.5'}`}
-                            ></span>
+                            <span className={`pointer-events-none inline-block h-4 w-4 transform rounded-full bg-white shadow transition mt-0.5 ${isAnnual ? 'translate-x-5' : 'translate-x-0.5'}`}></span>
                         </button>
-                        <span
-                            classNameName={`flex items-center gap-1 ${isAnnual ? 'text-white' : 'text-neutral-500'}`}
-                        >
+                        <span className={`flex items-center gap-1 ${isAnnual ? 'text-white' : 'text-neutral-500'}`}>
                             Annual
-                            <span classNameName="px-1.5 py-0.5 text-[10px] text-emerald-400 bg-emerald-950 border border-emerald-800 rounded">
-                                Save 20%
-                            </span>
+                            <span className="px-1.5 py-0.5 text-[10px] text-emerald-400 bg-emerald-950 border border-emerald-800 rounded">Save 20%</span>
                         </span>
                     </div>
                 </div>

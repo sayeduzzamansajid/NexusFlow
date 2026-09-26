@@ -7,6 +7,7 @@ import Hero from './components/sections/Hero'
 import LogoCloud from './components/sections/LogoCloud'
 import Matrics from './components/sections/Matrics'
 import Navbar from './components/sections/Navbar'
+import Pricing from './components/sections/Pricing'
 import Solutions from './components/sections/Solutions'
 import Testimonials from './components/sections/Testimonials'
 
@@ -22,6 +23,7 @@ function App() {
         <Solutions />
         <Matrics />
         <Testimonials />
+        <Pricing />
         <FAQ />
         <CTA />
       </main>

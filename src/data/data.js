@@ -179,3 +179,33 @@ export const faqData = [
     answer: 'We are SOC2 Type II certified. All customer code and repository data are encrypted at rest with AES-256 and in transit with TLS 1.3. We never train public foundation models on private customer repositories.'
   }
 ]
+
+export const footerColumns = [
+  {
+    title: 'Product',
+    links: [
+      { label: 'AI Sprints', href: '#features' },
+      { label: 'Edge Previews', href: '#features' },
+      { label: 'Architecture Canvas', href: '#features' },
+      { label: 'Pricing', href: '#pricing' }
+    ]
+  },
+  {
+    title: 'Solutions',
+    links: [
+      { label: 'Engineering Squads', href: '#solutions' },
+      { label: 'Startups & Scaleups', href: '#solutions' },
+      { label: 'Enterprise Security', href: '#solutions' },
+      { label: 'Remote Teams', href: '#solutions' }
+    ]
+  },
+  {
+    title: 'Company',
+    links: [
+      { label: 'About Us', href: '#about' },
+      { label: 'Careers', href: '#careers' },
+      { label: 'Security & Trust', href: '#security' },
+      { label: 'Contact', href: '#contact' }
+    ]
+  }
+]

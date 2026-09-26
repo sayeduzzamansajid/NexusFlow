@@ -1,7 +1,13 @@
+import { useState } from 'react'
 import { faqData } from "../../data/data";
 import FaqAcordion from "../common/FaqAcordion";
 
 const FAQ = () => {
+    const [openId, setOpenId] = useState(null);
+
+    const handleToggle = (id) => {
+        setOpenId((prevId) => (prevId === id ? null : id))
+    }
     return (
         <section className="py-24 border-b border-neutral-800 bg-black">
             <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -19,7 +25,12 @@ const FAQ = () => {
 
                 <div className="divide-y divide-neutral-800 border-y border-neutral-800" id="faq-accordion">
                     {
-                        faqData.map(q => <FaqAcordion key={q.id} q={q} />)
+                        faqData.map(q => <FaqAcordion
+                            key={q.id}
+                            q={q}
+                            isOpen={openId === q.id}
+                            onToggle={() => handleToggle(q.id)}
+                        />)
                     }
                 </div>
 

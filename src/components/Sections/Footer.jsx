@@ -1,3 +1,5 @@
+import { footerColumns } from "../../data/data";
+
 
 const Footer = () => {
     return (
@@ -31,39 +33,22 @@ const Footer = () => {
 
                     {/* <!-- Column 2: Product --> */}
 
-                    <div className="space-y-3 font-mono">
-                        <div className="text-[11px] font-bold text-white uppercase tracking-wider">Product</div>
-                        <ul className="space-y-2 text-neutral-400">
-                            <li><a href="#features" className="hover:text-white transition-colors">AI Sprints</a></li>
-                            <li><a href="#features" className="hover:text-white transition-colors">Edge Previews</a></li>
-                            <li><a href="#features" className="hover:text-white transition-colors">Architecture Canvas</a></li>
-                            <li><a href="#pricing" className="hover:text-white transition-colors">Pricing</a></li>
-                        </ul>
-                    </div>
-
-                    {/* <!-- Column 3: Solutions --> */}
-
-                    <div className="space-y-3 font-mono">
-                        <div className="text-[11px] font-bold text-white uppercase tracking-wider">Solutions</div>
-                        <ul className="space-y-2 text-neutral-400">
-                            <li><a href="#solutions" className="hover:text-white transition-colors">Engineering Squads</a></li>
-                            <li><a href="#solutions" className="hover:text-white transition-colors">Startups & Scaleups</a></li>
-                            <li><a href="#solutions" className="hover:text-white transition-colors">Enterprise Security</a></li>
-                            <li><a href="#solutions" className="hover:text-white transition-colors">Remote Teams</a></li>
-                        </ul>
-                    </div>
-
-                    {/* <!-- Column 4: Company --> */}
-
-                    <div className="space-y-3 font-mono">
-                        <div className="text-[11px] font-bold text-white uppercase tracking-wider">Company</div>
-                        <ul className="space-y-2 text-neutral-400">
-                            <li><a href="#about" className="hover:text-white transition-colors">About Us</a></li>
-                            <li><a href="#careers" className="hover:text-white transition-colors">Careers</a></li>
-                            <li><a href="#security" className="hover:text-white transition-colors">Security & Trust</a></li>
-                            <li><a href="#contact" className="hover:text-white transition-colors">Contact</a></li>
-                        </ul>
-                    </div>
+                    {footerColumns.map((col) => (
+                        <div key={col.title} className="space-y-3 font-mono">
+                            <div className="text-[11px] font-bold text-white uppercase tracking-wider">
+                                {col.title}
+                            </div>
+                            <ul className="space-y-2 text-neutral-400">
+                                {col.links.map((link) => (
+                                    <li key={link.label}>
+                                        <a href={link.href} className="hover:text-white transition-colors">
+                                            {link.label}
+                                        </a>
+                                    </li>
+                                ))}
+                            </ul>
+                        </div>
+                    ))}
 
                 </div>
 
