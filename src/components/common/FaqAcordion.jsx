@@ -1,10 +1,10 @@
-
+import Expand from '../../assets/icons/chevron-down.svg'
 const FaqAcordion = ({ q, onToggle, isOpen }) => {
     return (
         <div className="faq-item py-6 px-3">
             <button onClick={onToggle} className="faq-trigger w-full cursor-pointer flex items-center justify-between text-left focus:outline-none" aria-expanded={isOpen}>
                 <span className="text-base font-semibold text-white">{q.question}</span>
-                <img src="src/assets/icons/chevron-down.svg" alt="Expand" className={`faq-icon w-4 h-4 invert opacity-60 transition-transform ${isOpen ? 'rotate-180' : ''
+                <img src={Expand} alt="Expand" className={`faq-icon w-4 h-4 invert opacity-60 transition-transform ${isOpen ? 'rotate-180' : ''
                     }`} />
             </button>
             {isOpen && (

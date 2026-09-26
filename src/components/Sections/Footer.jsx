@@ -1,5 +1,8 @@
 import { footerColumns } from "../../data/data";
-
+import logo from '../../assets/icons/logo.svg'
+import github from '../../assets/icons/github.svg'
+import twitter from '../../assets/icons/twitter.svg'
+import discord from '../../assets/icons/discord.svg'
 
 const Footer = () => {
     return (
@@ -12,7 +15,7 @@ const Footer = () => {
 
                     <div className="col-span-2 space-y-4">
                         <div className="flex items-center gap-2 text-white">
-                            <img src="/src/assets/icons/logo.svg" alt="NexusFlow" className="w-5 h-5 invert" />
+                            <img src={logo} alt="NexusFlow" className="w-5 h-5 invert" />
                             <span className="text-sm font-semibold">NexusFlow</span>
                         </div>
                         <p className="text-xs text-neutral-500 max-w-xs leading-relaxed">
@@ -20,13 +23,13 @@ const Footer = () => {
                         </p>
                         <div className="flex items-center gap-3 pt-2">
                             <a href="#github" aria-label="GitHub" className="text-neutral-500 hover:text-white transition-colors">
-                                <img src="/src/assets/icons/github.svg" alt="GitHub" className="w-4 h-4 invert opacity-60 hover:opacity-100" />
+                                <img src={github} alt="GitHub" className="w-4 h-4 invert opacity-60 hover:opacity-100" />
                             </a>
                             <a href="#twitter" aria-label="Twitter" className="text-neutral-500 hover:text-white transition-colors">
-                                <img src="/src/assets/icons/twitter.svg" alt="Twitter" className="w-4 h-4 invert opacity-60 hover:opacity-100" />
+                                <img src={twitter} alt="Twitter" className="w-4 h-4 invert opacity-60 hover:opacity-100" />
                             </a>
                             <a href="#discord" aria-label="Discord" className="text-neutral-500 hover:text-white transition-colors">
-                                <img src="/src/assets/icons/discord.svg" alt="Discord" className="w-4 h-4 invert opacity-60 hover:opacity-100" />
+                                <img src={discord} alt="Discord" className="w-4 h-4 invert opacity-60 hover:opacity-100" />
                             </a>
                         </div>
                     </div>

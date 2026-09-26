@@ -7,54 +7,54 @@ export const navLinks = [
 ]
 
 export const brands = [
-  { name: 'Acme', src: 'src/assets/logos/acme.svg' },
-  { name: 'Linearify', src: 'src/assets/logos/linear.svg' },
-  { name: 'PulseScale', src: 'src/assets/logos/pulse.svg' },
-  { name: 'NovaSphere', src: 'src/assets/logos/novasphere.svg' },
-  { name: 'CloudForge', src: 'src/assets/logos/cloudforge.svg' },
-  { name: 'DevMatrix', src: 'src/assets/logos/devmatrix.svg' }
+  { name: 'Acme', src: '/assets/logos/acme.svg' },
+  { name: 'Linearify', src: '/assets/logos/linear.svg' },
+  { name: 'PulseScale', src: '/assets/logos/pulse.svg' },
+  { name: 'NovaSphere', src: '/assets/logos/novasphere.svg' },
+  { name: 'CloudForge', src: '/assets/logos/cloudforge.svg' },
+  { name: 'DevMatrix', src: '/assets/logos/devmatrix.svg' }
 ]
 
 export const featuredData = [
   {
     id: '01',
     code: '01 / AUTOMATIONS',
-    icon: 'src/assets/icons/sparkles.svg',
+    icon: '/assets/icons/sparkles.svg',
     title: 'AI-Driven Sprints',
     description: 'Auto-generate PR summaries, triage incoming bug tickets, and balance developer capacity with natural language prompts.'
   },
   {
     id: '02',
     code: '02 / CANVAS',
-    icon: 'src/assets/icons/zap.svg',
+    icon: '/assets/icons/zap.svg',
     title: 'Real-time Architecture Canvas',
     description: 'Co-design system architectures, map dependencies, and link live GitHub repositories directly into visual planning boards.'
   },
   {
     id: '03',
     code: '03 / ANALYTICS',
-    icon: 'src/assets/icons/sparkles.svg',
+    icon: '/assets/icons/sparkles.svg',
     title: 'Predictive Cycle Time',
     description: 'Machine learning forecasts on deployment bottlenecks, PR review lag times, and sprint velocity trends.'
   },
   {
     id: '04',
     code: '04 / COMPLIANCE',
-    icon: 'src/assets/icons/shield.svg',
+    icon: '/assets/icons/shield.svg',
     title: 'SOC2 Type II Security',
     description: 'End-to-end 256-bit encryption, role-based access control, custom SAML SSO, and complete audit logging by default.'
   },
   {
     id: '05',
     code: '05 / ECOSYSTEM',
-    icon: '/src/assets/icons/shield.svg',
+    icon: '/assets/icons/shield.svg',
     title: '100+ Integrations',
     description: 'Bi-directional webhooks and sync with GitHub, GitLab, Jira, Figma, Linear, Slack, Notion, and Datadog.'
   },
   {
     id: '06',
     code: '06 / PIPELINES',
-    icon: '/src/assets/icons/zap.svg',
+    icon: '/assets/icons/zap.svg',
     title: 'Serverless CI/CD Triggers',
     description: 'Instant execution of build, test, and release gates across isolated edge environments with zero cold starts.'
   }
@@ -88,19 +88,19 @@ export const testimonialData = [
     quote: '"NexusFlow transformed our sprint cycles. The automatic PR summaries and real-time canvas eliminated 40% of our daily sync overhead."',
     name: 'Sarah Chen',
     role: 'VP Eng @ CloudNova',
-    avatar: 'src/assets/images/avatar-1.svg'
+    avatar: '/assets/images/avatar-1.svg'
   },
   {
     quote: '"We migrated 60+ engineers from fragmented legacy tools to NexusFlow in one afternoon. The developer experience is world-class."',
     name: 'Marcus Vance',
     role: 'CTO @ HyperScale',
-    avatar: 'src/assets/images/avatar-2.svg'
+    avatar: '/assets/images/avatar-2.svg'
   },
   {
     quote: '"The edge preview pipelines and branch triggers feel magical. NexusFlow makes shipping software as fast as thinking about it."',
     name: 'Elena Rostova',
     role: 'Lead Architect @ Pulse',
-    avatar: 'src/assets/images/avatar-3.svg'
+    avatar: '/assets/images/avatar-3.svg'
   }
 ]
 
