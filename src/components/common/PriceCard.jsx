@@ -74,7 +74,7 @@ const PriceCard = ({ plan, isAnnual }) => {
                 <div className="pt-4 border-t border-neutral-900 space-y-2.5 text-xs text-neutral-300 font-mono">
                     {features.map((feature, idx) => (
                         <div key={idx} className="flex items-center gap-2">
-                            <img src="src/assets/icons/check.svg" alt="" className="w-3.5 h-3.5 invert" />
+                            <img src={check} alt="check" className="w-3.5 h-3.5 invert" />
                             <span>{feature}</span>
                         </div>
                     ))}
