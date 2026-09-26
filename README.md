@@ -2,6 +2,13 @@
 
 A **React + Tailwind CSS** implementation of the NexusFlow landing page for the **Learn With Sumit React Assignment – Module 01**.
 
+
+## Live Demo
+
+🔗 [NexusFlow Live Demo](YOUR_LIVE_LINK_HERE)
+
+
+
 ## Objective
 
 The goal was to convert the provided **HTML + Tailwind CSS landing page** into a complete **Vite + React** project while keeping the original design as close to pixel-perfect as possible.
