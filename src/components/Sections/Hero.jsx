@@ -1,3 +1,4 @@
+import { useState } from 'react'
 import globe from '../../assets/icons/globe.svg'
 import arrowRight from '../../assets/icons/arrow-right.svg'
 import copy from '../../assets/icons/copy.svg'
@@ -5,6 +6,16 @@ import avatar1 from '../../assets/images/avatar-1.svg'
 import avatar2 from '../../assets/images/avatar-1.svg'
 import avatar3 from '../../assets/images/avatar-1.svg'
 const Hero = () => {
+
+
+    const [copied, setCopied] = useState(false)
+    const cliText = 'npx create-nexusflow-app@latest'
+
+    const handleCopy = () => {
+        navigator.clipboard.writeText(cliText)
+        setCopied(true)
+        setTimeout(() => setCopied(false), 2000)
+    }
     return (
         <section className="relative pt-16 pb-20 md:pt-24 md:pb-28 overflow-hidden vercel-glow">
 
@@ -49,10 +60,15 @@ const Hero = () => {
                         <div className="w-full sm:w-auto flex-1 flex items-center justify-between gap-3 px-3.5 py-2.5 bg-[#0a0a0a] border border-neutral-800 rounded-lg text-xs font-mono text-neutral-300 shadow-inner">
                             <div className="flex items-center gap-2 overflow-hidden">
                                 <span className="text-neutral-500 select-none">~</span>
-                                <span className="truncate">npx create-nexusflow-app@latest</span>
+                                <span className="truncate">{cliText}</span>
                             </div>
-                            <button type="button" aria-label="Copy Command" className="p-1 hover:text-white text-neutral-400 transition-colors">
-                                <img src={copy} alt="Copy" className="w-4 h-4 invert" />
+                            <button
+                                onClick={handleCopy} type="button" aria-label="Copy Command" className="p-1 hover:text-white text-neutral-400 transition-colors">
+                                {copied ? (
+                                    <span className="text-emerald-400 text-[10px] font-sans">Copied!</span>
+                                ) : (
+                                    <img src={copy} alt="Copy" className="w-4 h-4 invert" />
+                                )}
                             </button>
                         </div>
 
